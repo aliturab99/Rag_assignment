@@ -6,7 +6,7 @@ from langchain_community.vectorstores import FAISS
 load_dotenv()
 
 
-def load_faiss_index(faiss_path: str = "./faiss_httpx_index"):
+def load_faiss_index(faiss_path: str = "./faiss_index"):
     """Loads the local FAISS index using the same OpenAI embedding model."""
     embeddings = OpenAIEmbeddings(model="text-embedding-3-small")
     return FAISS.load_local(
@@ -23,7 +23,7 @@ def retrieve_chunks(
 ) -> list[dict]:
     """
     Retrieves the top-k most relevant chunks and their similarity scores for a question.
-    Note: FAISS returns L2 distance by default (lower score = higher similarity).
+    FAISS returns L2 distance by default (lower score = higher similarity).
     """
     vectorstore = load_faiss_index(faiss_path)
 
