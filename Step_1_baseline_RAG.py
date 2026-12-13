@@ -5,6 +5,8 @@ from langchain_text_splitters import (MarkdownHeaderTextSplitter, RecursiveChara
 from langchain_openai import OpenAIEmbeddings
 from langchain_community.vectorstores import FAISS
 
+load_dotenv()
+
 headers_to_split_on = [
     ("#", "Header_1"),
     ("##", "Header_2"),
