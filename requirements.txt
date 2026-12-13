@@ -1,0 +1,9 @@
+certifi
+faiss-cpu
+langchain-community
+langchain-openai
+langchain-text-splitters
+langgraph
+pydantic
+python-dotenv
+streamlit>=1.30,<2
